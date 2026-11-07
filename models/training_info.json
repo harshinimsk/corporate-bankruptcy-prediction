@@ -1,0 +1,15 @@
+{
+  "source_file": "taiwanese_bankruptcy.csv",
+  "target_column": "Bankrupt?",
+  "rows_used": 6819,
+  "feature_count": 94,
+  "bankrupt_rows": 220,
+  "non_bankrupt_rows": 6599,
+  "random_state": 42,
+  "test_size": 0.2,
+  "models": [
+    "logistic_regression",
+    "random_forest",
+    "xgboost"
+  ]
+}
